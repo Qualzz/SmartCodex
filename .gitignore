@@ -1,0 +1,13 @@
+.DS_Store
+.idea/
+*.iml
+
+bridge/node_modules/
+bridge/dist/
+
+watch/.gradle/
+watch/local.properties
+watch/app/build/
+watch/build/
+
+submission/
